@@ -16,8 +16,10 @@ You'll need Python 3 with Tkinter, which is included in most Python installation
 ```bash
 git clone https://github.com/ABarqawi9/Temperature-Converter-GUI.git
 cd Temperature-Converter-GUI
-python Project.py
+python3 Project.py
 ```
+
+On Windows, use `python` instead of `python3`.
 
 ## How to use it
 

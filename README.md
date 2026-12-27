@@ -1,40 +1,42 @@
 # Temperature Converter
 
-## Table of Contents
-- [Description](#description)
-- [Features](#features)
-- [How to Use](#how-to-use)
-- [Customization](#customization)
-- [Future Enhancements](#future-enhancements)
-
-## Description
-Welcome to the Temperature Converter! This Python application provides a simple and interactive way to convert temperatures between Celsius and Fahrenheit using the Tkinter library for a graphical user interface.
+A small desktop app that converts temperatures between Celsius and Fahrenheit, built with Python and Tkinter.
 
 ## Features
-- **User-Friendly Interface:** A clean and intuitive UI using Tkinter.
-- **Conversion Options:** Convert between Celsius to Fahrenheit and Fahrenheit to Celsius.
-- **Color Indicator:** Background color changes based on the temperature range (green for cooler temperatures, red for warmer ones).
-- **Error Handling:** Displays an error message if the user enters invalid input.
-- **Clear Button:** Easily reset the input and output fields.
 
-## How to Use
-1. Run the script using a Python interpreter.
-2. Select the conversion type from the dropdown menu.
-3. Enter the temperature value in the input field.
-4. Click the **Convert** button to see the converted temperature.
-5. The result will be displayed, and the background color will change based on the temperature.
-6. Click **Clear** to reset the fields.
+- **Two-way conversion** between Celsius and Fahrenheit, rounded to two decimal places
+- **Color indicator:** the result label turns green at 25 °C or below and red above it
+- **Input validation:** shows a clear message if the input isn't a number
+- **Clear button** to reset the form
 
-## Customization
-You can customize the application by modifying the following constants in the `temperature_converter.py` script:
-- **Background Colors:** Adjust the color logic for different temperature ranges.
-- **Default Conversion Type:** Change the default option in the dropdown menu.
-- **Window Title:** Modify the application's title as needed.
+## Run it locally
 
-## Future Enhancements
-This is a basic implementation of a Temperature Converter. Here are some ideas for future improvements:
-- **More Units:** Support for Kelvin and other temperature scales.
-- **Dark Mode:** A toggle for dark/light theme.
-- **History:** Store and display a history of conversions.
-- **Improved UI:** Enhance the appearance with better fonts, icons, and styles.
-- **Multi-Language Support:** Allow users to choose different languages.
+You'll need Python 3 with Tkinter, which is included in most Python installations.
+
+```bash
+git clone https://github.com/ABarqawi9/Temperature-Converter-GUI.git
+cd Temperature-Converter-GUI
+python Project.py
+```
+
+## How to use it
+
+1. Choose a conversion from the dropdown menu.
+2. Enter a temperature.
+3. Click **Convert** to see the result, or **Clear** to start again.
+
+## What it demonstrates
+
+- Building a graphical interface with Tkinter
+- Structuring an app around a class
+- Handling user input and errors
+
+## Possible improvements
+
+- Add Kelvin and other units
+- Keep a history of recent conversions
+- Add a dark mode
+
+## Author
+
+**Abdelrahman Barqawi** · [GitHub](https://github.com/ABarqawi9)
